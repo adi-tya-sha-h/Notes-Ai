@@ -51,7 +51,7 @@ npm install
 
 Create a `.env` file inside `server/`:GROQ_API_KEY=your_actual_groq_api_key_here
 PORT=3000
-
+NOTE: API keys have expiry dates so if the existing one expires then make your own API key.
 Get a free key at [console.groq.com](https://console.groq.com).
 
 **4. Start the backend**
@@ -70,16 +70,6 @@ Open `index.html` in your browser (or use VS Code's Live Server extension). Make
 3. Backend sends your text to Groq's API — once for notes, once for quiz generation
 4. Notes render as structured summaries; quiz renders as clickable MCQs
 5. Submit the quiz to see your score
-
-## Status
-✅ Frontend UI complete
-✅ Backend Express server working
-✅ AI notes generation working (Groq)
-✅ AI quiz generation working (Groq)
-✅ Scoring & feedback working
-🚧 Deployment (Render + Netlify) — in progress
-🚧 PDF upload support — planned
-🚧 Quiz history / persistence — planned
 
 ## Roadmap
 - [ ] Deploy backend (Render/Railway)

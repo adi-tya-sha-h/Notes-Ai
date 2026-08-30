@@ -2,6 +2,8 @@
 
 Paste your notes, lecture text, or study material — get back structured, exam-ready summaries and an interactive multiple-choice quiz to test yourself on the spot.
 
+# This project is part of build with antigravity program 
+
 ## Live Demo
 - Frontend: https://incandescent-puppy-51301b.netlify.app
 - Backend API: https://notes-ai-backend-1pcb.onrender.com

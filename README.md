@@ -65,7 +65,7 @@ You should see `Server running on port 3000`.
 Open `index.html` in your browser (or use VS Code's Live Server extension). Make sure the backend is running first — the frontend calls `http://localhost:3000` for notes/quiz generation.
 
 ## How It Works
-1. Paste text into the input box (minimum ~100 words recommended for good results)
+1. Paste any amount of text into the input box; more context can produce more detailed study aids
 2. Click **Generate Study Buddy**
 3. Backend sends your text to Groq's API — once for notes, once for quiz generation
 4. Notes render as structured summaries; quiz renders as clickable MCQs

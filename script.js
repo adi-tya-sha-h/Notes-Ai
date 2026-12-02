@@ -279,12 +279,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 showError('Please paste some notes or study material first.');
                 return;
             }
-            const wordCount = rawText.split(/\s+/).filter(Boolean).length;
-            if (wordCount < 100) {
-                showError('Please enter at least 100 words to generate meaningful study aids.');
-                return;
-            }
-
             // Set Loading State
             setLoading(true);
 
